@@ -1,6 +1,0 @@
-.vscode
-*.zip
-wk_wars2x/config.lua
-tablet/config.lua
-sonoran_updatehelper/run.lock
-filestore/**/*
