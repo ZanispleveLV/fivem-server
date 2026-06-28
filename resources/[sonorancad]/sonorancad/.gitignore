@@ -1,0 +1,7 @@
+config.json
+update.zip
+unzip/
+.vscode
+.git
+!stream/.gitkeep
+npm-shrinkwrap.json

@@ -1,0 +1,14 @@
+resources/\[Cars]/
+
+# Graphics
+resources/lwe/
+resources/radiance/
+resources/RoadsOfEuropeDE/
+
+
+# ELS
+resources/els_fivem/client/
+resources/els_fivem/ELS/
+resources/els_fivem/patterns/
+resources/els_fivem/server/
+resources/els_fivem/shared/
